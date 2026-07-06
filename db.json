@@ -1,0 +1,40 @@
+{
+  "cars": [
+    {
+      "carName": "i10",
+      "carModel": "Hyundai",
+      "carYear": "2011",
+      "id": "b5b7"
+    },
+    {
+      "carName": "Honda city",
+      "carModel": "Honda",
+      "carYear": "2015",
+      "id": "ecc6"
+    },
+    {
+      "carName": "Honda civic",
+      "carModel": "Honda",
+      "carYear": "2014",
+      "id": "0928"
+    },
+    {
+      "id": "d5a1",
+      "carName": "i20",
+      "carModel": "Hyundai",
+      "carYear": "2019"
+    }
+  ],
+  "company": [
+    {
+      "id": "e36a",
+      "compName": "Hyundai",
+      "compYear": "1958"
+    },
+    {
+      "id": "e574",
+      "compName": "Honda",
+      "compYear": "1956"
+    }
+  ]
+}
